@@ -1,0 +1,158 @@
+body {
+  font-family: "Cossette Texte", sans-serif;
+  margin: 0;
+  background-color: rgb(75, 75, 75);
+}
+main {
+}
+a {
+  text-decoration: none;
+}
+#main-header {
+  height: 5rem;
+  color: rgb(193, 135, 59);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(29, 29, 29);
+  /*position: absolute;text-align: center;*/
+  /*width: 100%;*/
+  padding: 0px 5%;
+}
+#logo {
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgb(240, 164, 80);
+}
+.menu-btn {
+  width: 2rem;
+  height: 2rem;
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.menu-btn span {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+}
+#main-header ul {
+  list-style-type: none;
+  display: flex;
+  /*padding: auto 30px; justify-content: space-between;
+  width: 400px;*/
+  padding: 0;
+  margin: 0;
+  /*margin: 30px 80px;font-size: 20px;
+  font-weight: bold;*/
+}
+#main-header li {
+  margin: 0 1rem;
+}
+#main-header nav a {
+  color: rgb(193, 135, 59);
+  font-size: 1.25rem;
+}
+#main-header nav a:hover {
+  color: rgb(228, 163, 44);
+  /*  color: rgb(29, 29, 29);
+    padding: 5px 10px;
+    border-radius: 4px;*/
+}
+#side-drawer {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(29, 29, 29);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;/*very important*/
+}
+#side-drawer:target {
+  display: block;
+}
+#side-drawer header {
+  height: 5rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0px 5%;
+}
+#side-drawer ul {
+  list-style-type: none;
+  padding: 4rem 1rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+#side-drawer a {
+  color: rgb(193, 135, 59);
+  font-size: 1.5rem;
+}
+#side-drawer a:hover {
+  color: rgb(228, 163, 44);
+}
+
+main h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: rgb(238, 164, 80);
+}
+#latest-products {
+  width: 80%;
+  /*align-items: center;*/
+  margin: 2rem auto;
+}
+#latest-products ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.food-items {
+  border-radius: 15px;
+  background-color: rgb(228, 206, 108);
+  overflow: hidden;
+}
+.food-items img {
+  height: 15rem;
+  width: 100%;
+  object-fit: cover;
+}
+.food-item-content {
+  text-align: center;
+  padding: 1rem;
+}
+.btn {
+  color: aliceblue;
+  font-size: 20px;
+  background-color: rgb(223, 135, 20);
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  margin: 10px;
+}
+.btn:hover {
+  background-color: rgb(184, 106, 5);
+}
+
+@media (max-width: 48rem) {
+  #latest-products ul {
+    display: grid;
+    grid-template-columns: 100%; /*1fr*/
+  }
+  .menu-btn {
+    display: flex;
+  }
+  main h1 {
+    font-size: 1.5rem;
+  }
+  #main-header nav {
+    display: none;
+    text-align: center;
+  }
+}
